@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050611" />
+  <title>KV Concierge | Kennebec Valley House Music Festival</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span>KV</span> Concierge</div>
+    <p class="tag">Kennebec Valley House Music Festival</p>
+  </header>
+  <main id="chat" aria-live="polite">
+    <div class="msg bot">
+      <p>Hi, I'm KV Concierge. I answer from official festival info only. Ask me anything.</p>
+    </div>
+  </main>
+  <section class="starters" id="starters">
+    <button type="button">When and where is it?</button>
+    <button type="button">Is it free?</button>
+    <button type="button">Who is playing?</button>
+  </section>
+  <form id="form" autocomplete="off">
+    <label class="sr-only" for="q">Your question</label>
+    <input id="q" type="text" maxlength="300" placeholder="Ask about the festival" required />
+    <button type="submit" id="send">Send</button>
+  </form>
+</body>
+</html>
